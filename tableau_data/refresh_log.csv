@@ -1,0 +1,2 @@
+refreshed_at,latest_month,drafted_by,status,detail,attempts,numbers_checked,numbers_failed,sentences_dropped,indicator_cells_checked,indicator_cells_mismatched
+2026-12-20 11:45,November 2011,"Claude (Opus 5.5, in Claude Code)",Previous commentary kept,"TypeError: ""Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted""",1,16,0,0,240,0

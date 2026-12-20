@@ -1,0 +1,10 @@
+step,rows_affected,step_order,action
+Raw rows (both sheets),1067371,0,Input
+Exact duplicate rows,34335,1,Removed
+Sale,1003340,9,Kept
+Zero-price line,2571,2,Removed
+Return,17914,8,Kept
+Stock write-off,3393,2,Removed
+Postage / carriage,3788,2,Removed
+Bad-debt adjustment,6,2,Removed
+"Fees, manual & test codes",2024,2,Removed

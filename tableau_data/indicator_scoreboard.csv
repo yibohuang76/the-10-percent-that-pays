@@ -1,0 +1,10 @@
+row_order,indicator,latest,year_ago,change,signal
+1,Net revenue,$2.25M,$2.20M,+2.3%,Better
+2,Orders,"2,751","2,719",+1.2%,Better
+3,Average order value,$834,$831,+0.4%,Flat
+4,Active customers,"1,660","1,606",+3.4%,Better
+5,New customers,191,326,-41.4%,Worse
+6,Returning customers,"1,469","1,280",+14.8%,Better
+7,Month-1 retention,31.7%,25.9%,+5.8 pp,Better
+8,Customers gone quiet,274,277,-1.1%,Better
+9,Return rate,1.7%,2.5%,-0.7 pp,Better

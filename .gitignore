@@ -1,0 +1,11 @@
+# Rebuilt by clean_retail.py / build scripts; too large or machine-specific for the repo
+raw/
+tableau_build/
+tableau_data/sales_lines.csv
+powerbi/
+refresh/
+__pycache__/
+hyperd*.log
+*.twbx
+*.twbr
+~*

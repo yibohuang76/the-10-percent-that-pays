@@ -1,0 +1,50 @@
+{
+  "drafted_by": "Claude (Opus 5.5, in Claude Code)",
+  "sentences": [
+    {
+      "text": "November 2011 brought in $2.25M, only 2.3% more than November 2010, and the growth came from customers who already buy, not new ones.",
+      "claims": [
+        {"text": "$2.25M", "fact": "net_revenue", "direction": "none"},
+        {"text": "2.3%", "fact": "net_revenue_yoy", "direction": "up"}
+      ]
+    },
+    {
+      "text": "Returning customers rose 14.8% to 1,469, and 31.7% of October's new customers ordered again in November, up 5.8 pp on a year earlier.",
+      "claims": [
+        {"text": "14.8%", "fact": "returning_customers_yoy", "direction": "up"},
+        {"text": "1,469", "fact": "returning_customers", "direction": "none"},
+        {"text": "31.7%", "fact": "m1_retention", "direction": "none"},
+        {"text": "5.8 pp", "fact": "m1_retention_yoy", "direction": "up"}
+      ]
+    },
+    {
+      "text": "The weak spot is winning new customers: they fell 41.4% to 191, and September to November brought in 600 against 940 a year earlier.",
+      "claims": [
+        {"text": "41.4%", "fact": "new_customers_yoy", "direction": "down"},
+        {"text": "191", "fact": "new_customers", "direction": "none"},
+        {"text": "600", "fact": "new_customers_3m", "direction": "none"},
+        {"text": "940", "fact": "new_customers_3m_year_ago", "direction": "none"}
+      ]
+    },
+    {
+      "text": "Some of that drop is the data starting in December 2009, which counts some earlier buyers as new in 2010, so the real fall is smaller but still worth watching.",
+      "claims": []
+    },
+    {
+      "text": "Customers going quiet held steady at 274 against 277, and returns eased to 1.7% of sales from 2.5%, so the existing base is not wearing away.",
+      "claims": [
+        {"text": "274", "fact": "lapsed_customers", "direction": "none"},
+        {"text": "277", "fact": "lapsed_customers_year_ago", "direction": "none"},
+        {"text": "1.7%", "fact": "return_rate", "direction": "none"},
+        {"text": "2.5%", "fact": "return_rate_year_ago", "direction": "none"}
+      ]
+    },
+    {
+      "text": "With order size barely changed at $834 (up 0.4%), growth now rests on loyal customers, and fewer new ones today means fewer loyal ones next year.",
+      "claims": [
+        {"text": "$834", "fact": "avg_order_value", "direction": "none"},
+        {"text": "0.4%", "fact": "avg_order_value_yoy", "direction": "up"}
+      ]
+    }
+  ]
+}
